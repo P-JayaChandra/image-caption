@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OFFLINE_MODE=true
+    volumes:
+      - ~/.cache/huggingface:/root/.cache/huggingface
